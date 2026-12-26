@@ -1,6 +1,6 @@
 {
   "name": "Swintendo Nitch",
-  "version": "1.0",
+  "version": "1.1",
   "background": {
     "color": "#ebebeb"
   },
@@ -9,8 +9,7 @@
   },
   "animations": {
     "move": "smooth",
-    "moveSpeed": 1.4,
-    "open": "zoom"
+    "moveSpeed": 1.4
   },
   "clock": {
     "x": 1800,
