@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><img src="pictures/icons.jpg" width="100%" alt="Nine round icons to pick from: cat, fox, bear, panda, bunny, frog, penguin, robot and alien"><br><b>Pick your icon</b></td>
-    <td width="50%"></td>
+    <td width="50%" align="center" valign="top"><img src="pictures/control-center.jpg" width="100%" alt="A light grey panel at the top right with square white buttons, Wi-Fi chosen with a light blue outline"><br><b>Control center</b></td>
   </tr>
 </table>
 
