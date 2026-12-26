@@ -25,6 +25,7 @@
 - Buttons for inputs, the app store, skins, light or dark, and settings
 - Nine icons: press Up from the apps, then OK
 - Soft clicks while you browse
+- Its own control center: hold Home (needs Skinny Launcher 1.2)
 
 ## Install
 

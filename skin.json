@@ -1,6 +1,6 @@
 {
   "name": "Swintendo Nitch",
-  "version": "1.1",
+  "version": "1.2",
   "background": {
     "color": "#ebebeb"
   },
@@ -332,6 +332,26 @@
     },
     "options": {
       "background": "#3c3c3c"
+    },
+    "controlCenter": {
+      "background": "#2d2d2d",
+      "clock": {
+        "color": "#ffffff"
+      },
+      "date": {
+        "color": "#b8b8b8"
+      },
+      "buttons": {
+        "color": "#ffffff",
+        "valueColor": "#7be0ff",
+        "background": "#454545",
+        "selected": {
+          "color": "#ffffff"
+        }
+      },
+      "settings": {
+        "iconColor": "#ffffff"
+      }
     }
   },
   "credits": {
@@ -342,5 +362,62 @@
     "forward": "forward.wav",
     "back": "back.wav",
     "open": "open.wav"
+  },
+  "controlCenter": {
+    "x": 1130,
+    "y": 54,
+    "width": 736,
+    "corner": 12,
+    "background": "#ebebeb",
+    "dim": 0.4,
+    "open": "slide",
+    "clock": {
+      "x": 1180,
+      "y": 92,
+      "size": 64,
+      "weight": 500,
+      "color": "#2d2d2d"
+    },
+    "date": {
+      "x": 1182,
+      "y": 176,
+      "size": 28,
+      "color": "#6a6a6a"
+    },
+    "settings": {
+      "x": 1742,
+      "y": 102,
+      "width": 84,
+      "height": 84,
+      "corner": 42,
+      "iconSize": 42,
+      "iconColor": "#6a6a6a"
+    },
+    "buttons": {
+      "x": 1170,
+      "y": 244,
+      "width": 318,
+      "height": 124,
+      "gap": 20,
+      "corner": 6,
+      "size": 27,
+      "valueSize": 23,
+      "weight": 500,
+      "color": "#2d2d2d",
+      "valueColor": "#1180aa",
+      "background": "#ffffff",
+      "iconSize": 36,
+      "iconColor": "#ffffff",
+      "iconBackground": "#8a8a8a",
+      "iconOn": "#19a9cc",
+      "iconX": 18,
+      "textX": 104,
+      "selected": {
+        "color": "#2d2d2d",
+        "border": "#19c3e6",
+        "borderWidth": 7,
+        "borderGap": 4
+      }
+    }
   }
 }
