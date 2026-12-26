@@ -1,0 +1,347 @@
+{
+  "name": "Swintendo Nitch",
+  "version": "1.0",
+  "background": {
+    "color": "#ebebeb"
+  },
+  "effects": {
+    "smooth": true
+  },
+  "animations": {
+    "move": "smooth",
+    "moveSpeed": 1.4,
+    "open": "zoom"
+  },
+  "clock": {
+    "x": 1800,
+    "y": 72,
+    "size": 44,
+    "weight": 500,
+    "color": "#2d2d2d",
+    "align": "right"
+  },
+  "decorations": [
+    {
+      "image": "cat.png",
+      "x": 110,
+      "y": 50,
+      "width": 92,
+      "choices": [
+        "cat.png",
+        "fox.png",
+        "bear.png",
+        "panda.png",
+        "bunny.png",
+        "frog.png",
+        "penguin.png",
+        "robot.png",
+        "alien.png"
+      ]
+    },
+    {
+      "text": "{app}",
+      "x": 140,
+      "y": 208,
+      "size": 42,
+      "weight": 500,
+      "color": "#1180aa",
+      "room": 1500
+    },
+    {
+      "image": "line.png",
+      "x": 60,
+      "y": 970,
+      "width": 1800
+    },
+    {
+      "image": "dot.png",
+      "x": 1268,
+      "y": 996,
+      "width": 46
+    },
+    {
+      "text": "OK",
+      "x": 1291,
+      "y": 1007,
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "color": "#ffffff"
+    },
+    {
+      "text": "Open",
+      "x": 1328,
+      "y": 1000,
+      "size": 32,
+      "color": "#2d2d2d"
+    },
+    {
+      "image": "dot.png",
+      "x": 1450,
+      "y": 996,
+      "width": 46
+    },
+    {
+      "text": "OK",
+      "x": 1473,
+      "y": 1007,
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "color": "#ffffff"
+    },
+    {
+      "text": "Hold for options",
+      "x": 1510,
+      "y": 1000,
+      "size": 32,
+      "color": "#2d2d2d"
+    }
+  ],
+  "apps": {
+    "layout": "row",
+    "x": 140,
+    "y": 290,
+    "width": 410,
+    "shape": 1,
+    "gap": 22,
+    "corner": 4,
+    "selected": {
+      "border": "#19c3e6",
+      "borderWidth": 7,
+      "borderGap": 6
+    },
+    "name": {
+      "show": "never"
+    }
+  },
+  "settingsButton": {
+    "x": 566,
+    "y": 766,
+    "size": 124,
+    "gap": 42,
+    "color": "#6a6a6a",
+    "background": "#ffffff",
+    "selected": {
+      "border": "#19c3e6",
+      "borderWidth": 7,
+      "borderGap": 7
+    },
+    "names": {
+      "size": 32,
+      "color": "#1180aa"
+    },
+    "buttons": [
+      {
+        "does": "inputs",
+        "image": "inputs.png",
+        "color": "#e8453c"
+      },
+      {
+        "does": "store",
+        "image": "store.png",
+        "color": "#ee8400"
+      },
+      {
+        "does": "skins",
+        "image": "skins.png",
+        "color": "#2f7de1"
+      },
+      {
+        "does": "light",
+        "image": "moon.png",
+        "color": "#7a5cd6"
+      },
+      {
+        "does": "settings",
+        "color": "#6a6a6a"
+      }
+    ]
+  },
+  "menu": {
+    "x": 620,
+    "y": 200,
+    "width": 1180,
+    "rowHeight": 78,
+    "size": 38,
+    "color": "#2d2d2d",
+    "background": "#ebebeb",
+    "corner": 6,
+    "title": {
+      "x": 140,
+      "y": 76,
+      "size": 52,
+      "weight": 600,
+      "color": "#2d2d2d"
+    },
+    "preview": {
+      "x": 100,
+      "y": 330,
+      "width": 460,
+      "border": "#19c3e6",
+      "borderWidth": 6
+    },
+    "selected": {
+      "color": "#0e6f94",
+      "background": "#ffffff",
+      "border": "#19c3e6",
+      "borderWidth": 4
+    }
+  },
+  "options": {
+    "x": 660,
+    "y": 300,
+    "width": 600,
+    "corner": 10,
+    "background": "#f7f7f7",
+    "border": "#19c3e6",
+    "borderWidth": 5
+  },
+  "dark": {
+    "background": {
+      "color": "#2d2d2d"
+    },
+    "clock": {
+      "color": "#ffffff"
+    },
+    "decorations": [
+      {
+        "image": "cat.png",
+        "x": 110,
+        "y": 50,
+        "width": 92,
+        "choices": [
+          "cat.png",
+          "fox.png",
+          "bear.png",
+          "panda.png",
+          "bunny.png",
+          "frog.png",
+          "penguin.png",
+          "robot.png",
+          "alien.png"
+        ]
+      },
+      {
+        "text": "{app}",
+        "x": 140,
+        "y": 208,
+        "size": 42,
+        "weight": 500,
+        "color": "#7be0ff",
+        "room": 1500
+      },
+      {
+        "image": "line-dark.png",
+        "x": 60,
+        "y": 970,
+        "width": 1800
+      },
+      {
+        "image": "dot-dark.png",
+        "x": 1268,
+        "y": 996,
+        "width": 46
+      },
+      {
+        "text": "OK",
+        "x": 1291,
+        "y": 1007,
+        "size": 20,
+        "weight": 700,
+        "align": "center",
+        "color": "#2d2d2d"
+      },
+      {
+        "text": "Open",
+        "x": 1328,
+        "y": 1000,
+        "size": 32,
+        "color": "#ffffff"
+      },
+      {
+        "image": "dot-dark.png",
+        "x": 1450,
+        "y": 996,
+        "width": 46
+      },
+      {
+        "text": "OK",
+        "x": 1473,
+        "y": 1007,
+        "size": 20,
+        "weight": 700,
+        "align": "center",
+        "color": "#2d2d2d"
+      },
+      {
+        "text": "Hold for options",
+        "x": 1510,
+        "y": 1000,
+        "size": 32,
+        "color": "#ffffff"
+      }
+    ],
+    "apps": {
+      "overlay": {
+        "image": "edge.png"
+      }
+    },
+    "settingsButton": {
+      "color": "#ffffff",
+      "background": "#4a4a4a",
+      "names": {
+        "color": "#7be0ff"
+      },
+      "buttons": [
+        {
+          "does": "inputs",
+          "image": "inputs.png",
+          "color": "#ff8a80"
+        },
+        {
+          "does": "store",
+          "image": "store.png",
+          "color": "#ffb74d"
+        },
+        {
+          "does": "skins",
+          "image": "skins.png",
+          "color": "#8cc4ff"
+        },
+        {
+          "does": "light",
+          "image": "sun.png",
+          "color": "#ffe07a"
+        },
+        {
+          "does": "settings",
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "menu": {
+      "color": "#ffffff",
+      "background": "#2d2d2d",
+      "title": {
+        "color": "#ffffff"
+      },
+      "selected": {
+        "color": "#ffffff",
+        "background": "#4f4f4f"
+      }
+    },
+    "options": {
+      "background": "#3c3c3c"
+    }
+  },
+  "credits": {
+    "Creator": "hertn",
+    "Icons and sounds": "hertn"
+  },
+  "sounds": {
+    "forward": "forward.wav",
+    "back": "back.wav",
+    "open": "open.wav"
+  }
+}
