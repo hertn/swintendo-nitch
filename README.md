@@ -12,7 +12,7 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="pictures/light.jpg" width="100%" alt="The light version: a row of square app tiles on light grey, round buttons under them and a cat icon at the top left"><br><b>Light</b></td>
+    <td width="50%" align="center" valign="top"><img src="screenshot.jpg" width="100%" alt="The light version: a row of square app tiles on light grey, round buttons under them and a cat icon at the top left"><br><b>Light</b></td>
     <td width="50%" align="center" valign="top"><img src="pictures/dark.jpg" width="100%" alt="The same home screen in dark grey with white text"><br><b>Dark</b></td>
   </tr>
   <tr>
